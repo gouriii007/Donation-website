@@ -1,0 +1,52 @@
+.achievements-section {
+  background-image: linear-gradient(to bottom, var(--dark-blue), var(--dark-blue-light));
+  position: relative;
+  overflow: hidden;
+}
+
+.counters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  text-align: center;
+}
+
+.counter-item {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  border: 1px solid rgba(135, 206, 235, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.counter-item:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  border-color: rgba(135, 206, 235, 0.3);
+}
+
+.counter-number {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--sky-blue);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-shadow: 0 0 20px rgba(135, 206, 235, 0.3);
+}
+
+.counter-label {
+  color: var(--white);
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .counter-number {
+    font-size: 2.5rem;
+  }
+}

@@ -1,0 +1,149 @@
+.donation-section {
+  background-color: var(--dark-blue-light);
+  position: relative;
+}
+
+.donation-container {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 3rem;
+  background: var(--dark-blue);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.qr-box {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.qr-title {
+  color: var(--white);
+  margin-bottom: 2rem;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+.qr-image-wrapper {
+  background: white;
+  padding: 1rem;
+  border-radius: 16px;
+  margin-bottom: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.qr-code {
+  display: block;
+  max-width: 250px;
+  width: 100%;
+  height: auto;
+}
+
+.direct-pay-btn {
+  width: 100%;
+  text-align: center;
+}
+
+.bank-details-box {
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.details-title {
+  color: var(--accent-yellow);
+  font-size: 1.5rem;
+  margin-bottom: 2rem;
+  font-family: var(--font-heading);
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.detail-row:last-of-type {
+  border-bottom: none;
+  margin-bottom: 2rem;
+}
+
+.detail-label {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+.detail-value-group {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.detail-value {
+  color: var(--white);
+  font-size: 1.3rem;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  letter-spacing: 0.5px;
+}
+
+.copy-btn {
+  background: rgba(135, 206, 235, 0.1);
+  color: var(--sky-blue);
+  border: 1px solid rgba(135, 206, 235, 0.2);
+  padding: 0.4rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.copy-btn:hover {
+  background: var(--sky-blue);
+  color: var(--dark-blue);
+}
+
+.secure-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--sky-blue);
+  background: rgba(135, 206, 235, 0.05);
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+@media (max-width: 900px) {
+  .donation-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .qr-box {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
+
+@media (max-width: 500px) {
+  .bank-details-box {
+    padding: 2rem 1.5rem;
+  }
+  
+  .detail-value {
+    font-size: 1.1rem;
+  }
+}
